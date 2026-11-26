@@ -288,6 +288,108 @@
       }
     },
     {
+      "codename": "cheetah",
+      "name": "Pixel 7 Pro",
+      "oem": "Google",
+      "maintainer": "Niv",
+      "status": "official",
+      "version": "1.1",
+      "date": "2026-11-26",
+      "patch": "2026-11-01",
+      "variants": [
+        {
+          "type": "GMS",
+          "size": "3.77 GB",
+          "url": "https://dl.auroraosp.fyi/cheetah/auroraOS-1.1-20261126-OFFICIAL-GMS-cheetah.zip"
+        },
+        {
+          "type": "VANILLA",
+          "size": "—",
+          "url": "#"
+        },
+        {
+          "type": "CORE",
+          "size": "—",
+          "url": "#"
+        }
+      ],
+      "notes": "Tensor G2.",
+      "changelog": "#",
+      "fastboot": {
+        "filename": "auroraOS_cheetah-fastboot-20261126.zip",
+        "size": "43.0 MB",
+        "url": "https://dl.auroraosp.fyi/cheetah/auroraOS_cheetah-fastboot-20261126.zip"
+      }
+    },
+    {
+      "codename": "panther",
+      "name": "Pixel 7",
+      "oem": "Google",
+      "maintainer": "Niv",
+      "status": "official",
+      "version": "1.1",
+      "date": "2026-11-26",
+      "patch": "2026-11-01",
+      "variants": [
+        {
+          "type": "GMS",
+          "size": "3.77 GB",
+          "url": "https://dl.auroraosp.fyi/panther/auroraOS-1.1-20261126-OFFICIAL-GMS-panther.zip"
+        },
+        {
+          "type": "VANILLA",
+          "size": "—",
+          "url": "#"
+        },
+        {
+          "type": "CORE",
+          "size": "—",
+          "url": "#"
+        }
+      ],
+      "notes": "Tensor G2.",
+      "changelog": "#",
+      "fastboot": {
+        "filename": "auroraOS_panther-fastboot-20261126.zip",
+        "size": "42.9 MB",
+        "url": "https://dl.auroraosp.fyi/panther/auroraOS_panther-fastboot-20261126.zip"
+      }
+    },
+    {
+      "codename": "lynx",
+      "name": "Pixel 7a",
+      "oem": "Google",
+      "maintainer": "Niv",
+      "status": "official",
+      "version": "1.1",
+      "date": "2026-11-26",
+      "patch": "2026-11-01",
+      "variants": [
+        {
+          "type": "GMS",
+          "size": "3.77 GB",
+          "url": "https://dl.auroraosp.fyi/lynx/auroraOS-1.1-20261126-OFFICIAL-GMS-lynx.zip"
+        },
+        {
+          "type": "VANILLA",
+          "size": "—",
+          "url": "#"
+        },
+        {
+          "type": "CORE",
+          "size": "—",
+          "url": "#"
+        }
+      ],
+      "notes": "Tensor G2.",
+      "changelog": "#",
+      "fastboot": {
+        "filename": "auroraOS_lynx-fastboot-20261126.zip",
+        "size": "42.5 MB",
+        "url": "https://dl.auroraosp.fyi/lynx/auroraOS_lynx-fastboot-20261126.zip"
+      }
+    },
+    {
       "codename": "racer",
       "name": "Motorola Edge (2020)",
       "oem": "Motorola",
