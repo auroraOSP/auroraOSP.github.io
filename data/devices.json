@@ -44,9 +44,9 @@
       "notes": "Tensor G4. The full Google System UI, reverse engineered from CP2A.",
       "changelog": "#",
       "fastboot": {
-        "filename": "auroraOS_caiman-fastboot-20261103.zip",
-        "size": "44.6 MB",
-        "url": "https://dl.auroraosp.fyi/caiman/auroraOS_caiman-fastboot-20261103.zip"
+        "filename": "auroraOS_caiman-fastboot-20261230.zip",
+        "size": "46.0 MB",
+        "url": "https://dl.auroraosp.fyi/caiman/auroraOS_caiman-fastboot-20261230.zip"
       }
     },
     {
@@ -78,9 +78,9 @@
       "notes": "Tensor G4. The full Google System UI, reverse engineered from CP2A.",
       "changelog": "#",
       "fastboot": {
-        "filename": "auroraOS_komodo-fastboot-20261103.zip",
-        "size": "44.6 MB",
-        "url": "https://dl.auroraosp.fyi/komodo/auroraOS_komodo-fastboot-20261103.zip"
+        "filename": "auroraOS_komodo-fastboot-20261230.zip",
+        "size": "46.0 MB",
+        "url": "https://dl.auroraosp.fyi/komodo/auroraOS_komodo-fastboot-20261230.zip"
       }
     },
     {
@@ -112,9 +112,9 @@
       "notes": "Tensor G4. The full Google System UI, reverse engineered from CP2A.",
       "changelog": "#",
       "fastboot": {
-        "filename": "auroraOS_tokay-fastboot-20261103.zip",
-        "size": "44.5 MB",
-        "url": "https://dl.auroraosp.fyi/tokay/auroraOS_tokay-fastboot-20261103.zip"
+        "filename": "auroraOS_tokay-fastboot-20261230.zip",
+        "size": "46.0 MB",
+        "url": "https://dl.auroraosp.fyi/tokay/auroraOS_tokay-fastboot-20261230.zip"
       }
     },
     {
@@ -146,9 +146,9 @@
       "notes": "Tensor G4.",
       "changelog": "#",
       "fastboot": {
-        "filename": "auroraOS_tegu-fastboot-20261103.zip",
-        "size": "42.8 MB",
-        "url": "https://dl.auroraosp.fyi/tegu/auroraOS_tegu-fastboot-20261103.zip"
+        "filename": "auroraOS_tegu-fastboot-20261230.zip",
+        "size": "44.2 MB",
+        "url": "https://dl.auroraosp.fyi/tegu/auroraOS_tegu-fastboot-20261230.zip"
       }
     },
     {
@@ -180,9 +180,9 @@
       "notes": "Tensor G5.",
       "changelog": "#",
       "fastboot": {
-        "filename": "auroraOS_frankel-fastboot-20261103.zip",
-        "size": "43.7 MB",
-        "url": "https://dl.auroraosp.fyi/frankel/auroraOS_frankel-fastboot-20261103.zip"
+        "filename": "auroraOS_frankel-fastboot-20261230.zip",
+        "size": "48.3 MB",
+        "url": "https://dl.auroraosp.fyi/frankel/auroraOS_frankel-fastboot-20261230.zip"
       }
     },
     {
@@ -214,9 +214,9 @@
       "notes": "Tensor G5.",
       "changelog": "#",
       "fastboot": {
-        "filename": "auroraOS_blazer-fastboot-20261103.zip",
-        "size": "43.7 MB",
-        "url": "https://dl.auroraosp.fyi/blazer/auroraOS_blazer-fastboot-20261103.zip"
+        "filename": "auroraOS_blazer-fastboot-20261230.zip",
+        "size": "48.3 MB",
+        "url": "https://dl.auroraosp.fyi/blazer/auroraOS_blazer-fastboot-20261230.zip"
       }
     },
     {
@@ -248,9 +248,9 @@
       "notes": "Tensor G5.",
       "changelog": "#",
       "fastboot": {
-        "filename": "auroraOS_mustang-fastboot-20261103.zip",
-        "size": "43.7 MB",
-        "url": "https://dl.auroraosp.fyi/mustang/auroraOS_mustang-fastboot-20261103.zip"
+        "filename": "auroraOS_mustang-fastboot-20261230.zip",
+        "size": "48.3 MB",
+        "url": "https://dl.auroraosp.fyi/mustang/auroraOS_mustang-fastboot-20261230.zip"
       }
     },
     {
@@ -282,9 +282,9 @@
       "notes": "Tensor G4.",
       "changelog": "#",
       "fastboot": {
-        "filename": "auroraOS_stallion-fastboot-20261103.zip",
-        "size": "42.9 MB",
-        "url": "https://dl.auroraosp.fyi/stallion/auroraOS_stallion-fastboot-20261103.zip"
+        "filename": "auroraOS_stallion-fastboot-20261230.zip",
+        "size": "44.4 MB",
+        "url": "https://dl.auroraosp.fyi/stallion/auroraOS_stallion-fastboot-20261230.zip"
       }
     },
     {
@@ -316,9 +316,9 @@
       "notes": "Tensor G2.",
       "changelog": "#",
       "fastboot": {
-        "filename": "auroraOS_cheetah-fastboot-20261126.zip",
-        "size": "43.0 MB",
-        "url": "https://dl.auroraosp.fyi/cheetah/auroraOS_cheetah-fastboot-20261126.zip"
+        "filename": "auroraOS_cheetah-fastboot-20261230.zip",
+        "size": "44.4 MB",
+        "url": "https://dl.auroraosp.fyi/cheetah/auroraOS_cheetah-fastboot-20261230.zip"
       }
     },
     {
@@ -350,9 +350,9 @@
       "notes": "Tensor G2.",
       "changelog": "#",
       "fastboot": {
-        "filename": "auroraOS_panther-fastboot-20261126.zip",
-        "size": "42.9 MB",
-        "url": "https://dl.auroraosp.fyi/panther/auroraOS_panther-fastboot-20261126.zip"
+        "filename": "auroraOS_panther-fastboot-20261230.zip",
+        "size": "44.2 MB",
+        "url": "https://dl.auroraosp.fyi/panther/auroraOS_panther-fastboot-20261230.zip"
       }
     },
     {
@@ -384,9 +384,9 @@
       "notes": "Tensor G2.",
       "changelog": "#",
       "fastboot": {
-        "filename": "auroraOS_lynx-fastboot-20261126.zip",
-        "size": "42.5 MB",
-        "url": "https://dl.auroraosp.fyi/lynx/auroraOS_lynx-fastboot-20261126.zip"
+        "filename": "auroraOS_lynx-fastboot-20261230.zip",
+        "size": "43.9 MB",
+        "url": "https://dl.auroraosp.fyi/lynx/auroraOS_lynx-fastboot-20261230.zip"
       }
     },
     {
