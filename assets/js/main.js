@@ -171,9 +171,8 @@
       '<em>Needed for a clean install &middot; ' + esc(fb.size) + '</em></span></a>';
   }
 
-  function deviceCard(d) {
-    var badge = hasBuild(d) ? (STATUS[d.status] || STATUS.community) : STATUS.pending;
-    var variants = (d.variants || []).map(function (v) {
+  function variantButtons(d, list) {
+    return (list || []).map(function (v) {
       var pending = !v.url || v.url === '#';
       var style = pending ? 'btn--outlined is-pending' : (v.type === 'GMS' ? 'btn--filled' : 'btn--tonal');
       var trail = pending ? 'Soon' : esc(v.size);
@@ -183,6 +182,31 @@
         '>' + esc(v.type) + '<span class="visually-hidden"> build for ' + esc(d.name) + '</span>' +
         ' <span style="opacity:.65;font-weight:500">' + trail + '</span></a>';
     }).join('');
+  }
+
+  /* The last build of the older Android base, with its own fastboot package. */
+  function previousRow(d) {
+    var p = d.previous;
+    if (!p || !hasBuild(p)) return '';
+    return '<details class="previous">' +
+      '<summary><span><b>Previous version</b><em>' + esc(p.label) + '</em></span></summary>' +
+      '<div class="previous__body">' +
+        '<dl class="device-card__rows">' +
+          '<div><dt>Version</dt><dd>' + esc(p.version) + '</dd></div>' +
+          '<div><dt>Build</dt><dd>' + fmtDate(p.date) + '</dd></div>' +
+          (p.patch ? '<div><dt>Security patch</dt><dd>' + fmtDate(p.patch) + '</dd></div>' : '') +
+        '</dl>' +
+        '<p class="body-sm">Going back from the current version needs a clean install, which wipes your data. ' +
+          'Use the fastboot package below, not the current one.</p>' +
+        '<div class="device-card__actions">' +
+          variantButtons({ name: d.name + ', previous version' }, p.variants) + '</div>' +
+        fastbootRow(p) +
+      '</div></details>';
+  }
+
+  function deviceCard(d) {
+    var badge = hasBuild(d) ? (STATUS[d.status] || STATUS.community) : STATUS.pending;
+    var variants = variantButtons(d, d.variants);
 
     return '' +
       '<article class="card card--interactive device-card" data-reveal>' +
@@ -203,6 +227,7 @@
         (d.notes ? '<p class="body-sm" style="margin-bottom:1.25rem">' + esc(d.notes) + '</p>' : '') +
         '<div class="device-card__actions">' + variants + '</div>' +
         fastbootRow(d) +
+        previousRow(d) +
       '</article>';
   }
 

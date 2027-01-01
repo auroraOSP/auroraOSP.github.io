@@ -532,3 +532,35 @@
 .fastboot-row span { display: grid; min-width: 0; }
 .fastboot-row b { font-size: .8125rem; font-weight: 650; }
 .fastboot-row em { font-style: normal; font-size: .75rem; opacity: .8; }
+
+/* Previous version — collapsed under the current downloads */
+.previous { margin-top: .75rem; border-radius: var(--shape-md); border: 1px solid var(--md-outline-variant); }
+.previous summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .7rem .9rem;
+  cursor: pointer;
+  list-style: none;
+  color: var(--md-on-surface-variant);
+}
+.previous summary::-webkit-details-marker { display: none; }
+.previous summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.previous[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+.previous summary span { display: grid; min-width: 0; }
+.previous summary b { font-size: .8125rem; font-weight: 650; }
+.previous summary em { font-style: normal; font-size: .75rem; opacity: .8; }
+.previous__body { padding: .25rem .9rem .9rem; }
+.previous__body .body-sm { margin-bottom: 1rem; }
+.previous__body .device-card__rows { margin: .5rem 0 1rem; }
+/* Opening one card must not stretch the others in its row */
+#device-grid:has(.previous[open]) { align-items: start; }
